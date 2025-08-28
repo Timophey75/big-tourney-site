@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #1c1c1c;
+  color: #f0f0f0;
+}
+
+.app {
+  text-align: center;
+}
+
+.header {
+  background: linear-gradient(90deg, #ff6a00, #333);
+  padding: 20px;
+  color: white;
+}
+
+.logo {
+  height: 80px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #f0f0f0;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ff6a00;
+}
+
+.section {
+  padding: 40px 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  background: #ff6a00;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e85c00;
+}
+
+.footer {
+  background: #111;
+  padding: 15px;
+  margin-top: 20px;
+}
